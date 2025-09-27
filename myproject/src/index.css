@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; background:#f9fafb; color:#111; padding:20px; }
+.name-form { max-width:480px; background:#fff; padding:18px; border-radius:8px; box-shadow:0 6px 16px rgba(0,0,0,0.06); }
+input[type="text"] { padding:8px 10px; border-radius:6px; border:1px solid #ddd; flex:1; }
+button { padding:8px 12px; border-radius:6px; border:none; background:#0070f3; color:white; cursor:pointer; }
+.result h3 { margin:0 0 6px 0; }
